@@ -42,7 +42,7 @@
     "dotenv": "^18.0.3",
     "express": "^5.2.1",
     "express-session": "^1.19.0",
-    "helmet": "^8.3.0",
+    "helmet": "^9.0.0",
     "mjml": "5.4.1",
     "nodemailer": "10.6.5",
     "passport": "^0.7.0",
