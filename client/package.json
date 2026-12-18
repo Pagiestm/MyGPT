@@ -34,7 +34,7 @@
   "devDependencies": {
     "@playwright/test": "^1.63.0",
     "@types/node": "^26.6.4",
-    "@vercel/functions": "^3.10.1",
+    "@vercel/functions": "^4.0.0",
     "@vitejs/plugin-vue": "^6.0.9",
     "@vue/tsconfig": "^0.9.1",
     "ai": "^7.0.127",
