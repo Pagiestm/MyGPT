@@ -1,3 +1,9 @@
+## [1.7.16](https://github.com/Pagiestm/MyGPT/compare/v1.7.15...v1.7.16) (2026-12-23)
+
+### Bug Fixes
+
+- **deps:** update dependency nodemailer to v10.6.8 ([#69](https://github.com/Pagiestm/MyGPT/issues/69)) ([2749694](https://github.com/Pagiestm/MyGPT/commit/274969406508e583cdac3bd9c8b51b96be786d06))
+
 ## [1.7.15](https://github.com/Pagiestm/MyGPT/compare/v1.7.14...v1.7.15) (2026-12-17)
 
 ### Bug Fixes
