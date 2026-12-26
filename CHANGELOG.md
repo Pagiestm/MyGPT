@@ -1,3 +1,9 @@
+## [1.7.18](https://github.com/Pagiestm/MyGPT/compare/v1.7.17...v1.7.18) (2026-12-26)
+
+### Bug Fixes
+
+- **deps:** update all non-major dependencies ([#74](https://github.com/Pagiestm/MyGPT/issues/74)) ([ed8ad33](https://github.com/Pagiestm/MyGPT/commit/ed8ad330ddd7689aa82a5a370cb39793bb0d32bc))
+
 ## [1.7.17](https://github.com/Pagiestm/MyGPT/compare/v1.7.16...v1.7.17) (2026-12-24)
 
 ### Bug Fixes
